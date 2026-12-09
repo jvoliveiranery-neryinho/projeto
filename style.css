@@ -1,4 +1,10 @@
-html {
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
   --text-color: white;
   --bg-url: url(./assets/bg-mobile.jpg);
   --stroke-color: rgba(255, 255, 255, 0.5);
@@ -32,7 +38,7 @@ body {
 }
 
 body * {
-  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-family: 'Inter', sans-serif;
   color: var(--text-color);
 }
 
@@ -40,7 +46,7 @@ body * {
   width: 100%;
   max-width: 588px;
   margin: 56px auto 0px;
-  padding: 24px;
+  padding: 0 24px;
 }
 
 /*profile*/
@@ -148,6 +154,7 @@ ul li a:hover {
 
 #social-links a:hover {
   background: var(--highlight-color);
+  padding: 16px;
 }
 
 footer {
